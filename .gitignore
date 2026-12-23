@@ -1,0 +1,14 @@
+# Visual Studio / C# build artifacts
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+packages/
